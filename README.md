@@ -23,7 +23,7 @@
    - Run locally via `npm run studio` (direct read/write to local `content/`) or connect a Fine-Grained GitHub PAT + optional `GITPRESS_STUDIO_PASSPHRASE` guard to operate directly against your forked GitHub repository.
 2. **Thematic Publications & Engineering Labs (`content/experiments/`):**
    - Organize work by durable domain tracks (`Financial Engineering`, `AI Engineering`, `Java Production Engineering`, `Engineering & Optimization`, `Developer Tools & Integration`) instead of one-off blogs.
-   - Tie every study to a concrete market pain point, reproducible GitHub lab evidence (Docker Compose, tests, benchmarks), and **one or more Monetization Opportunities** (`Research → Pitch → Accepted → Published → Paid`) with explicit contract **exclusivity rules** (`exclusive-article`, `canonical-allowed`, `non-exclusive`).
+   - Tie every study to a concrete engineering problem, reproducible GitHub lab evidence (Docker Compose, tests, benchmarks), and **publication targets & distribution routes** with explicit **exclusivity rules** (`exclusive-article`, `canonical-allowed`, `non-exclusive`).
 3. **Encrypted Vault & Automated Cloud Publishing:**
    - Tokens are encrypted with Web Crypto **AES-GCM** in browser `localStorage` and synced to **GitHub Actions Secrets** in one click using **`libsodium`** sealed boxes (`crypto_box_seal`).
    - [`.github/workflows/auto-publish.yml`](./.github/workflows/auto-publish.yml) runs hourly (`0 * * * *`), publishes any approved content whose `publish_date` has passed, and commits updated `status: published` frontmatter back to Git.
@@ -36,7 +36,7 @@
 | :--- | :--- | :--- |
 | `/` & `/blog/[slug]` | **Public Portfolio** | Thematic publications grid, engineering writing feed, Markdown article reader, and featured labs configured in `gitpress.config.ts`. |
 | `/studio` | **Content Pipeline & Review Drawer** | Format `Tabs`, publication & status filters, `@tanstack/react-table` DataTable, and right-side Review `Sheet` with exclusivity warnings, live char/thread counters, `Calendar` picker, and **Approve & Commit to Git**. |
-| `/studio/experiments` | **Experiments & Monetization** | Manage `content/experiments/*.md` labs: market problem, learning goals, GitHub evidence checklist, multiple monetization routes (`Research → Paid`), exclusivity rules, and 1-click handoff to AI Generator. |
+| `/studio/experiments` | **Experiments & Labs** | Manage `content/experiments/*.md` labs: engineering problem, learning goals, GitHub evidence checklist, publication routes & exclusivity rules, and 1-click handoff to AI Generator. |
 | `/studio/generate` | **Multi-Format AI Generator** | Load from an Experiment, paste raw notes, drop a `.md` file, or fetch a GitHub repo/commit URL; generate Blog, LinkedIn, X Thread (`---`), Newsletter, and **Publisher Pitch** simultaneously. |
 | `/studio/calendar` | **Editorial Calendar** | Monthly schedule grid with clickable post cards and unscheduled backlog. |
 | `/studio/integrations` | **Integrations & Token Vault** | Built-in **Keys & Setup Guide** drawer, GitHub repo + PAT tester, AI provider (`Gemini`, `OpenAI`, `Anthropic`, `Ollama Local`), LinkedIn / X / Bluesky / Mastodon / Buttondown vault, and **Sync Tokens to GitHub Secrets**. |
@@ -53,7 +53,7 @@ npm run studio
 Open:
 - Public Portfolio: `http://localhost:3000`
 - GitPress Studio: `http://localhost:3000/studio`
-- Experiments & Monetization: `http://localhost:3000/studio/experiments`
+- Experiments & Labs: `http://localhost:3000/studio/experiments`
 - Integrations & Keys Setup: `http://localhost:3000/studio/integrations`
 
 ### Verification Commands
