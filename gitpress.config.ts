@@ -74,7 +74,7 @@ export interface GitPressConfig {
 export const gitpressConfig: GitPressConfig = {
   site: {
     name: "GitPress Studio",
-    tagline: "Learn. Build. Document. Publish. Earn. — Git-native Learning & Content Platform.",
+    tagline: "Learn. Build. Document. Publish. — Git-native Learning & Content Platform.",
     author: "Your Name",
     authorRole: "Software Engineer & Technical Writer",
     bio: "Open-source GitPress Studio starter. Fork this repository under your own project name, edit gitpress.config.ts, replace the sample content/, and connect your tokens in /studio/integrations.",
@@ -171,7 +171,7 @@ export const gitpressConfig: GitPressConfig = {
     },
     {
       name: "GitPress Studio (Upstream)",
-      description: "Apache 2.0 open-source Git-native Learning & Content Business Platform with encrypted GitHub Actions Secret sync.",
+      description: "Apache 2.0 open-source Git-native Learning & Content Publishing Platform with encrypted GitHub Actions Secret sync.",
       repoUrl: "https://github.com/jonatasemidio/gitpress-studio",
       tags: ["Next.js", "shadcn/ui", "Apache-2.0"],
       status: "Open Source",

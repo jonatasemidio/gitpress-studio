@@ -1,7 +1,7 @@
 # GitPress Studio
 
-> **Learn. Build. Document. Publish. Earn.**  
-> Open-source (**Apache 2.0**), Git-native **Learning & Content Business Platform** built with **Next.js (App Router)**, **shadcn/ui**, **Tailwind CSS**, **`@octokit/rest`**, **`gray-matter`**, and **`libsodium`** — verified deterministically with **`riffter`**.
+> **Learn. Build. Document. Publish.**  
+> Open-source (**Apache 2.0**), Git-native **Learning & Content Publishing Platform** built with **Next.js (App Router)**, **shadcn/ui**, **Tailwind CSS**, **`@octokit/rest`**, **`gray-matter`**, and **`libsodium`** — verified deterministically with **`riffter`**.
 
 ---
 
